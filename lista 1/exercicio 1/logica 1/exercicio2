@@ -1,0 +1,13 @@
+let salarioSemanal // entrada - input
+let horasTrabalhadas // entrada - input
+let valorPago // saída - output
+
+salarioSemanal = prompt("INFORME O VALOR SEMANAL EM R$")
+horasTrabalhadas= prompt("informe o valor da hora em r$")
+
+horasTrabalhadas = parseFloat(horasTrabalhadas)
+valorPago = parseFloat(valorhora)
+salarioSemanal = horasTrabalhadas * valorhora
+
+
+alert("O salario sensal do funcionario é:" + salarioSemanal +"R$")

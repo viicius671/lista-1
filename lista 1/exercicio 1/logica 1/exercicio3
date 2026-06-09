@@ -1,0 +1,11 @@
+let valorTotal  // entrada - input
+let quantidadeProduto // entrada - input
+let preçoUnidade // saída - output
+
+quantidadeProduto = prompt("informe a quantidade de produto")
+preçoUnidade = prompt("informe o preço e unidade")
+
+quantidadeProduto = parseFloat(quantidadeProduto)
+preçoUnidade = parseFloat(preçoUnidade)
+valorTotal = quantidadeProduto * preçoUnidade
+alert("o valor total do produto é:"+ quantidadeProduto +" R$")
